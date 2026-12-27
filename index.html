@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Prateek</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Prateek</h1>
+        <p>First-year engineering student and aspiring software developer.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#timetable">Timetable</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hi! I am a first-year engineering student passionate about programming, problem-solving, and learning web development.</p>
+            <img src="https://avatar.iran.liara.run/public" alt="Profile avatar of Prateek" width="200">
+            <p>
+                Connect with me on 
+                <a href="https://github.com/PRA7EK" target="_blank" rel="noopener noreferrer">GitHub</a>.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills &amp; Goals</h2>
+            
+            <h3>My Skills</h3>
+            <ul>
+                <li>HTML5</li>
+                <li>C Programming</li>
+                <li>Java</li>
+                <li>Git &amp; GitHub</li>
+            </ul>
+
+            <h3>Goals for This Semester</h3>
+            <ol>
+                <li>Build strong fundamentals in HTML, CSS, and JavaScript</li>
+                <li>Practice competitive programming consistently</li>
+                <li>Create and host my own portfolio website</li>
+            </ol>
+        </section>
+
+       <section id="timetable">
+            <h2>Timetable</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Subject</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>Math</td>
+                        <td>9:00 AM</td>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>C Programming</td>
+                        <td>10:00 AM</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>Electronics</td>
+                        <td>11:00 AM</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" required>
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+                <br><br>
+
+                <label for="reason">Reason for contacting:</label>
+                <select id="reason">
+                    <option>Question</option>
+                    <option>Project</option>
+                    <option>Feedback</option>
+                </select>
+                <br><br>
+
+                <p>Preferred reply:</p>
+                <input type="radio" id="opt1" name="reply">
+                <label for="opt1">Email</label>
+                <input type="radio" id="opt2" name="reply">
+                <label for="opt2">Phone</label>
+                <br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" required></textarea>
+                <br><br>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+        </main>
+
+    <footer>
+        <p>Made by Prateek</p>
+    </footer>
+
+</body>
+</html>
